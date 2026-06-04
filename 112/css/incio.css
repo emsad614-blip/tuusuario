@@ -1,0 +1,159 @@
+/* RESET */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+
+.container{
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.header{
+    background: #1e3a5f;
+    color: white;
+    padding: 20px 0;
+}
+
+.header-flex{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo{
+    width: 80px;
+}
+
+.header h1{
+    font-size: 24px;
+}
+
+.header span{
+    font-size: 16px;
+    color: #aeeeff;
+}
+.banner{
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+                url('../img/escuela.jpg');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    padding: 80px 0;
+}
+
+.banner h2{
+    font-size: 40px;
+}
+
+.card{
+    background: white;
+    padding: 25px;
+    margin: 20px 0;
+    border-radius: 10px;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.1);
+}
+
+.cards-grid{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+.imagen-contenedor{
+    text-align: center;
+    margin: 30px 0;
+}
+
+.imagen-contenedor img{
+    width: 100%;
+    max-width: 600px;
+    border-radius: 10px;
+}
+
+/* FOOTER */
+.footer{
+    background: #1e3a5f;
+    color: white;
+    padding: 30px 0;
+    margin-top: 30px;
+}
+
+.footer-grid{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    text-align: center;
+}
+
+/* RESPONSIVE */
+@media(max-width: 768px){
+    .cards-grid{
+        grid-template-columns: 1fr;
+    }
+
+    .footer-grid{
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .banner h2{
+        font-size: 28px;
+    }
+}
+/* NAVBAR */
+nav{
+    background: #1e3a5f;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* LISTA */
+nav ul{
+    display: flex;
+    justify-content: center;
+    list-style: none;
+}
+
+/* ITEMS */
+nav li{
+    margin: 0;
+}
+
+/* LINKS */
+nav a{
+    display: block;
+    padding: 15px 20px;
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+/* HOVER */
+nav a:hover{
+    background: #3c6fa3;
+}
+
+/* ACTIVO (opcional) */
+nav a.active{
+    background: #00bcd4;
+    color: black;
+    font-weight: bold;
+}
+
+/* RESPONSIVE */
+@media(max-width: 768px){
+    nav ul{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav a{
+        border-top: 1px solid rgba(255,255,255,0.2);
+    }
+}
